@@ -1,2 +1,6 @@
 # java-projects
-Basic java programs for practice
+This repository contaims basic java programs
+-Palindrome
+-Prime Number
+-Factorial
+-Patterns
